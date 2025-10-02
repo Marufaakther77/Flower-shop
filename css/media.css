@@ -1,0 +1,19 @@
+/* Tablet */
+@media (max-width: 992px) {
+  .hero { flex-direction: column; text-align: center; }
+  .hero-content { max-width: 100%; }
+  .hero-img img { max-width: 300px; }
+  .flower-grid { flex-direction: column; align-items: center; }
+  .deal { flex-direction: column; text-align: center; }
+  .deal-text { max-width: 100%; margin-bottom: 20px; }
+  .insta-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .hero-content h1 { font-size: 2rem; }
+  .btn { padding: 10px 18px; font-size: 14px; }
+  .newsletter input { width: 100%; margin-bottom: 10px; }
+  .newsletter button { width: 100%; }
+  .insta-grid { grid-template-columns: 1fr; }
+}
